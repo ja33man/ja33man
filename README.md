@@ -35,14 +35,16 @@
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
 </p>
 
 ### 🚀 Featured projects
 | Project | What it is |
 |---|---|
+| 📻 [Car Radio](https://play.google.com/store/apps/details?id=com.maestrolabs.carradio) <br> <a href="https://play.google.com/store/apps/details?id=com.maestrolabs.carradio"><img src="https://img.shields.io/badge/Google_Play-live-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> | Free internet radio for Android Auto: find a station by search or share it from any app, switch favourites from the steering wheel. No ads, no in-app purchases. Built at Maestro Dev Labs in Kotlin / Jetpack Compose with AI coding agents under my direction and review — source is private |
 | 🔐 [privacy-policy-analyzer](https://github.com/ja33man/privacy-policy-analyzer) | Multi-agent LLM system that turns privacy policies into risk metadata + passive web scanning with OWASP ZAP |
 | 🎮 [godot-ai-dev](https://github.com/ja33man/godot-ai-dev) | Local, codebase-aware AI assistant for Godot 4: no cloud, no API keys |
 
 ---
 
-<p align="center"><i>Most of my professional work lives in private repos; public ones are personal projects in AI security and local AI tooling.</i></p>
+<p align="center"><i>Most of my professional work lives in private repos; public ones are personal projects in AI security and local AI tooling. Shipped apps link to their store pages.</i></p>
